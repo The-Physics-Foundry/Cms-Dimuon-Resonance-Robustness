@@ -1,9 +1,35 @@
 cff-version: 1.2.0
-message: "If you use this work, cite the authors and the original CMS data."
+message: "If you use MuonScope in your research, please cite this work and the original CMS Open Data."
 title: "Cross-Resonance Robustness and Selection-Induced Spectral Distortions in Dimuon Reconstruction Using CMS Open Data"
 authors:
-  - family-names: Uzoeshi
-    given-names: Chibueze
   - family-names: Durodola
     given-names: Daniel
+    affiliation: "Department of Physics, University of Lagos, Nigeria"
+  - family-names: Uzoeshi
+    given-names: Chibueze
+    affiliation: "Department of Physics, University of Lagos, Nigeria"
 version: 0.1.0
+repository-code: "https://github.com/The-Physics-Foundry/Cms-Dimuon-Resonance-Robustness"
+keywords:
+  - Particle Physics
+  - High-Energy Physics
+  - Computational Physics
+  - CMS Open Data
+  - Dimuon Reconstruction
+  - Resonance Spectroscopy
+  - Statistical Analysis
+  - Scientific Computing
+  - Open Science
+  - Reproducible Research
+preferred-citation:
+  type: unpublished
+  title: "Cross-Resonance Robustness and Selection-Induced Spectral Distortions in Dimuon Reconstruction Using CMS Open Data"
+  authors:
+    - family-names: Durodola
+      given-names: Daniel
+    - family-names: Uzoeshi
+      given-names: Chibueze
+  doi: "10.5281/zenodo.25212092"
+  year: 2026
+  publisher:
+    name: Zenodo
