@@ -1,8 +1,19 @@
 # Cross-Resonance Robustness and Selection-Induced Spectral Distortions in Dimuon Reconstruction Using CMS Open Data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25212092.svg)](https://doi.org/10.5281/zenodo.25212092)
+
 **Uzoeshi Chibueze & Durodola Daniel** — Department of Physics, University of Lagos, Nigeria.
 
-Research preprint, December 2026. Not an official CMS analysis or peer-reviewed publication.
+## Research Manuscript
+
+The MuonScope research manuscript is archived on Zenodo as a preprint with a permanent Digital Object Identifier (DOI).
+
+- **Publisher:** Zenodo
+- **Resource Type:** Preprint
+- **Year:** 2026
+- **DOI:** [10.5281/zenodo.25212092](https://doi.org/10.5281/zenodo.25212092)
+
+Both authors contributed equally to this work.
 
 ## Findings
 From 1,091,587 certified events we reconstructed 1,565,793 dimuon candidates. A frozen common medium-ID selection with ΔR ≤ 0.8 improved the J/ψ model-based significance proxy by 37.09% on held-out events; the bootstrap mean improvement was 36.75% (95% percentile interval 21.65–55.54%). The fitted peak displacement was −3.40 MeV (bootstrap interval −6.55 to −0.22 MeV). Alternative selections did not demonstrate an advantage. The φ background-step width reached its lower bound in validation.
@@ -33,6 +44,14 @@ CMS Open Data record [31306](https://opendata.cern.ch/record/31306), 2016 Run G 
 
 ## Interpretation
 Signal yields and S/sqrt(S+B) are model-dependent proxies, not true purity, detector efficiency or discovery significance. Pair correlations are addressed with event-level resampling within each window. The ρ/ω feature is not a resolved measurement of either particle. The φ validation fits are provisional. Momentum injections are numerical sensitivity tests, not detector calibration. See manuscript for details.
+
+## Citation
+
+If you use MuonScope in your research, please cite:
+
+Durodola, D., & Uzoeshi, C. (2026).
+*MuonScope: Cross-Resonance Robustness and Selection-Induced Spectral Distortions in Dimuon Reconstruction Using CMS Open Data.*
+Zenodo. https://doi.org/10.5281/zenodo.25212092
 
 ## License
 Proposed MIT license for original code only, subject to both authors' approval. CMS data and third-party materials retain their original terms. Cite the CMS record as well as this work.
